@@ -1,3 +1,3 @@
 ﻿asof,index_code,close,change_pct,above_ma50,above_ma200,ma200_rising,distribution_days,stall_days,signal,advice,top20_avg_change
-20261221,KS11,5290.34,2.72,False,False,False,4,0건,방어,25% 이상 현금 확보,1.23
-20261221,KQ11,759.19,1.64,True,False,False,5,0건,방어,25% 이상 현금 확보,1.23
+20261222,KS11,5173.41,-2.21,False,False,False,4,0건,주의,신규 진입 축소,-0.51
+20261222,KQ11,744.27,-1.97,True,False,False,4,0건,주의,신규 진입 축소,-0.51
